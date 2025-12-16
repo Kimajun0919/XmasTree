@@ -12,7 +12,7 @@ import {
 
 // 기존 프로젝트 설정 반영
 const firebaseConfig = {
-  apiKey: "AIzaSyCXaqnaoQYWZGywi_PPRohGaAJj_dBVDK0",
+  apiKey: "",
   authDomain: "haneulcard.firebaseapp.com",
   databaseURL: "https://haneulcard-default-rtdb.firebaseio.com",
   projectId: "haneulcard",
@@ -101,4 +101,5 @@ export async function deleteAllPrayers() {
   const prayersRef = ref(db, PRAYERS_PATH);
   await remove(prayersRef);
 }
+
 
